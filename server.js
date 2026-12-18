@@ -15,7 +15,7 @@ app.use(helmet({contentSecurityPolicy:false}));
 app.use(express.json({limit:'1mb'}));
 app.use(express.urlencoded({extended:false}));
 app.use(session({
- store:new SQLiteStore({db:'sessions.sqlite',dir:path.resolve('./data')}),
+ store:new SQLiteStore({db:'sessions.sqlite',dir:path.resolve(process.env.SESSION_DIR || './data')}),
  secret:process.env.SESSION_SECRET || 'development-only-change-me',
  resave:false,saveUninitialized:false,
  cookie:{httpOnly:true,sameSite:'lax',secure:process.env.NODE_ENV==='production',maxAge:1000*60*60*24*7}

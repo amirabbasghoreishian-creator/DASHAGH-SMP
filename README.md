@@ -65,3 +65,4 @@ The first admin is created from `ADMIN_USERNAME` and `ADMIN_PASSWORD`. Admin cre
 Free hosts often have ephemeral filesystems or sleep policies. SQLite and uploaded receipts require persistent storage. Verify that your chosen host supports persistent volumes; otherwise migrate the database to PostgreSQL and uploads to durable object storage.
 
 Creator: **amir_lOk**
+\n\n## Deployment\nSee `DEPLOY-README-FA.md` and `render.yaml`. Persistent storage is required for SQLite database, sessions, and uploaded receipts.\n
