@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090711"><title>DASHAGH SMP | سرور ماینکرفت</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div id="intro" class="intro"><div class="intro-mark">D<span>◆</span></div><b>DASHAGH SMP</b><small>WORLD OF SURVIVAL</small><button id="skipIntro">رد کردن</button></div>
+<header class="topbar"><a class="brand" href="#"><span class="brand-icon">D</span><span>DASHAGH <i>SMP</i></span></a><nav><a href="#home" data-fa="خانه" data-en="Home">خانه</a><a href="#status" data-fa="وضعیت سرور" data-en="Status">وضعیت سرور</a><a href="#shop" data-fa="فروشگاه" data-en="Shop">فروشگاه</a><a href="#news" data-fa="اخبار" data-en="News">اخبار</a></nav><div class="head-actions"><button class="ghost" id="langBtn">EN</button><button class="ghost" id="themeBtn">☼</button><button class="primary small" id="accountBtn">ورود / ثبت‌نام</button></div></header>
+<main>
+<section id="home" class="hero"><div class="hero-bg"></div><div class="hero-copy"><div class="eyebrow"><span class="pulse"></span> MINECRAFT JAVA SURVIVAL</div><h1>ماجراجویی از<br><em>اینجا شروع می‌شود</em></h1><p>به دنیای DASHAGH SMP خوش آمدی؛ جایی برای ساختن، رقابت، تجارت و ثبت لحظه‌های فراموش‌نشدنی.</p><div class="ip-box"><span>آدرس سرور</span><strong id="serverIp">DashaghSMPSchool.aternos.me</strong><button id="copyIp">کپی IP</button></div><div class="hero-buttons"><a class="primary" href="#status">ورود به سرور <b>↗</b></a><a class="secondary" href="#shop">مشاهده فروشگاه</a></div><div class="hero-meta"><span>✦ Survival SMP</span><span>✦ PvP & Events</span><span>✦ Player Trading</span></div></div><div class="hero-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="voxel voxel-main"><div class="voxel-top"></div><div class="voxel-side"></div><div class="voxel-front"><span>D</span></div></div><div class="floating f1">✦</div><div class="floating f2">◆</div><div class="art-caption">BUILD YOUR<br><b>LEGACY</b></div></div></section>
+<section id="status" class="section status-section"><div class="section-head"><div><div class="eyebrow">LIVE SERVER</div><h2>وضعیت <em>سرور</em></h2></div><span class="live-label"><i></i> LIVE CHECK</span></div><div class="status-card"><div class="status-main"><div class="status-indicator" id="statusDot"></div><div><small>وضعیت فعلی</small><h3 id="statusText">در حال بررسی...</h3></div></div><div class="stat"><small>بازیکنان آنلاین</small><b id="players">—</b></div><div class="stat"><small>ظرفیت سرور</small><b id="capacity">—</b></div><div class="stat"><small>نسخه</small><b>1.21.11+</b></div><div class="player-list" id="playerList">برای مشاهده بازیکنان، سرور باید آنلاین و API در دسترس باشد.</div></div></section>
+<section id="shop" class="section"><div class="section-head"><div><div class="eyebrow">UPGRADE YOUR GAME</div><h2>فروشگاه <em>رنک‌ها</em></h2><p>جایگاه خودت را در دنیای DASHAGH ارتقا بده.</p></div><span class="section-count">06 RANKS</span></div><div id="rankGrid" class="rank-grid"></div></section>
+<section id="reviews" class="section"><div class="section-head"><div><div class="eyebrow">COMMUNITY VOICES</div><h2>نظر <em>بازیکنان</em></h2></div><button class="secondary" id="reviewBtn">ثبت نظر</button></div><div id="reviewsGrid" class="review-grid"></div></section>
+<section id="news" class="section"><div class="section-head"><div><div class="eyebrow">LATEST UPDATES</div><h2>اخبار و <em>اطلاعیه‌ها</em></h2></div></div><div id="newsGrid" class="news-grid"></div></section>
+</main>
+<footer><div class="brand"><span class="brand-icon">D</span><span>DASHAGH <i>SMP</i></span></div><p>یک ماجراجویی، هزاران داستان.</p><div><a id="telegramLink" href="#">Telegram</a><a id="discordLink" href="#">Discord</a></div><small>© DASHAGH SMP · Created by <b>amir_lOk</b></small></footer>
+<div id="modal" class="modal hidden"><div class="modal-card"><button class="modal-close" id="closeModal">×</button><div id="modalContent"></div></div></div>
+<div id="toast" class="toast"></div>
+<script src="/app.js"></script>
+</body></html>
